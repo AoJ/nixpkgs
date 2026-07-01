@@ -101,7 +101,7 @@
     "string": "^3.3.3",
     "toobusy-js": "^0.5.1",
     "umzug": "^2.3.0",
-    "uuid": "^9.0.0",
+    "uuid": "^14.0.1",
     "validator": "^13.0.0",
     "winston": "^3.1.0",
     "xss": "^1.0.3"
@@ -175,7 +175,7 @@
     "jquery-ui": "1.13.2",
     "js-cookie": "3.0.1",
     "js-sequence-diagrams": "git+https://github.com/hedgedoc/js-sequence-diagrams.git",
-    "js-yaml": "3.14.1",
+    "js-yaml": "3.15.0",
     "jsonlint": "1.6.3",
     "keymaster": "1.6.2",
     "less": "4.1.3",
